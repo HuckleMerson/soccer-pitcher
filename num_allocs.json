@@ -1,0 +1,28 @@
+{
+    "Small rect. left top": [3, 7],
+    "Small rect. left main": [7, 8],
+    "Small rect. left bottom": [8, 4],
+    "Small rect. right bottom": [26, 30],
+    "Small rect. right main": [25, 26],
+    "Small rect. right top": [29, 25],
+
+    "Circle right": [21, 22],
+    "Circle left": [11, 12],
+
+    "Big rect. left top": [2, 10],
+    "Big rect. left main": [10, 13],
+    "Big rect. left bottom": [13, 5],
+    "Big rect. right top": [28, 20],
+    "Big rect. right main": [20, 23],
+    "Big rect. right bottom": [23, 31],
+
+
+    "Circle central": [16, 17],
+    "Circle middle": [31, 32],
+    "Middle line": [15, 18],
+
+    "Side line top": [1, 27],
+    "Side line right": [27, 32],
+    "Side line bottom": [32, 6],
+    "Side line left": [6, 1]
+}

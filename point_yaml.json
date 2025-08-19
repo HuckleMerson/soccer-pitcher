@@ -1,0 +1,155 @@
+{
+  "prefix_dirs": {
+    "side": [
+      "Side line",
+      {
+        "Side line top": ["Side line left", "Side line right"],
+        "Side line bottom": ["Side line right", "Side line left"],
+        "Side line left": ["Side line bottom", "Side line top"],
+        "Side line right": ["Side line top", "Side line bottom"]
+      }
+    ],
+    "big rect. left": [
+      "Big rect. left",
+      {
+        "Big rect. left top": ["Side line left", "Big rect. left main"],
+        "Big rect. left main": ["Big rect. left top", "Big rect. left bottom"],
+        "Big rect. left bottom": ["Big rect. left main", "Side line left"]
+      }
+    ],
+    "big rect. right": [
+      "Big rect. right",
+      {
+        "Big rect. right top": ["Side line right", "Big rect. right main"],
+        "Big rect. right main": [
+          "Big rect. right top",
+          "Big rect. right bottom"
+        ],
+        "Big rect. right bottom": ["Big rect. right main", "Side line right"]
+      }
+    ],
+    "small rect. left": [
+      "Small rect. left",
+      {
+        "Small rect. left top": ["Side line left", "Small rect. left main"],
+        "Small rect. left main": [
+          "Small rect. left top",
+          "Small rect. left bottom"
+        ],
+        "Small rect. left bottom": ["Small rect. left main", "Side line left"]
+      }
+    ],
+    "small rect. right": [
+      "Small rect. right",
+      {
+        "Small rect. right top": ["Side line right", "Small rect. right main"],
+        "Small rect. right main": [
+          "Small rect. right top",
+          "Small rect. right bottom"
+        ],
+        "Small rect. right bottom": [
+          "Small rect. right main",
+          "Side line right"
+        ]
+      }
+    ],
+    "middle line": [
+      "Middle line",
+      {
+        "Middle line": ["Side line top", "Side line bottom"]
+      }
+    ],
+    "circle central1": [
+      "Circle central",
+      {
+        "Circle central": ["Side line top", "Side line bottom"]
+      }
+    ],
+    "circle central2": [
+      "Circle central",
+      {
+        "Circle central": ["Small rect. right top", "Small rect. right bottom"]
+      }
+    ],
+    "circle central3": [
+      "Circle central",
+      {
+        "Circle central": ["Small rect. left top", "Small rect. left bottom"]
+      }
+    ],
+    "circle central4": [
+      "Circle central",
+      {
+        "Circle central": ["Big rect. right top", "Big rect. right bottom"]
+      }
+    ],
+    "circle central5": [
+      "Circle central",
+      {
+        "Circle central": ["Big rect. left top", "Big rect. left bottom"]
+      }
+    ],
+    "circle left1": [
+      "Circle left",
+      {
+        "Circle left": ["Big rect. left top", "Big rect. left bottom"]
+      }
+    ],
+    "circle left2": [
+      "Circle left",
+      {
+        "Circle left": ["Small rect. left top", "Small rect. left bottom"]
+      }
+    ],
+    "circle right": [
+      "Circle right",
+      {
+        "Circle right": ["Big rect. right top", "Big rect. right bottom"]
+      }
+    ],
+    "circle right2": [
+      "Circle right",
+      {
+        "Circle right": ["Small rect. right top", "Small rect. right bottom"]
+      }
+    ],
+    "circle middle1": [
+      "Circle middle",
+      {
+        "Circle middle": ["Big rect. left main", "Big rect. right main"]
+      }
+    ]
+  },
+  "num_allocs": {
+    "Small rect. left top": [3, 7],
+    "Small rect. left main": [7, 8],
+    "Small rect. left bottom": [8, 4],
+    "Small rect. right bottom": [24, 28],
+    "Small rect. right main": [23, 24],
+    "Small rect. right top": [27, 23],
+
+    "Circle right": [19, 20],
+    "Circle left": [11, 12],
+
+    "Big rect. left top": [2, 10],
+    "Big rect. left main": [10, 13],
+    "Big rect. left bottom": [13, 5],
+    "Big rect. right top": [26, 18],
+    "Big rect. right main": [18, 21],
+    "Big rect. right bottom": [21, 29],
+
+    "Circle central": [15, 16],
+    "Circle middle": [31, 32],
+    "Middle line": [14, 17],
+
+    "Side line top": [1, 25],
+    "Side line right": [25, 30],
+    "Side line bottom": [30, 6],
+    "Side line left": [6, 1]
+  },
+  "circle_cors": {
+    "Circle central": "Middle line",
+    "Circle left": "Big rect. left main",
+    "Circle right": "Big rect. right main"
+  }
+}
